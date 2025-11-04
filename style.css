@@ -1,0 +1,30 @@
+
+
+li {
+  list-style: none;
+}
+
+ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+h1 {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.item {
+  width: 255px;
+  height: 254px;
+  background: rgb(178, 57, 57);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: rgb(32, 23, 23);
+}
+.big {
+  display: flex;
+  justify-content: center;
+}
